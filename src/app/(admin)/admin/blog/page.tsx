@@ -1,0 +1,25 @@
+export default function AdminBlogPage() {
+  return (
+    <div className="space-y-6">
+      <div>
+        <h1 className="text-3xl font-serif italic mb-2">Blog Posts</h1>
+        <p className="text-white/60">Manage your stories and updates.</p>
+      </div>
+      
+      <div className="grid gap-6">
+        <div className="p-12 border border-white/10 rounded-lg flex flex-col items-center justify-center text-center space-y-4">
+          <div className="w-16 h-16 rounded-full bg-white/5 flex items-center justify-center">
+            <span className="text-2xl">✍️</span>
+          </div>
+          <div>
+            <h3 className="text-lg font-medium">No Posts Yet</h3>
+            <p className="text-white/40 max-w-sm mx-auto">Share your latest photography stories and studio updates with your audience.</p>
+          </div>
+          <button className="px-6 py-2 bg-white text-black text-sm font-medium rounded hover:bg-white/90 transition-colors">
+            Create First Post
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}
